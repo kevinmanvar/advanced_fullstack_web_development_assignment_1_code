@@ -1,0 +1,19 @@
+:root{
+  --bg: #ffffff;
+  --fg: #111827;
+}
+.app {
+  background: var(--bg);
+  color: var(--fg);
+  min-height:100vh;
+  font-family: Inter, system-ui, Arial;
+}
+.app.dark{
+  --bg: #0b1220;
+  --fg: #e6eef8;
+}
+button { padding:8px 10px; border-radius:8px; border:1px solid #ccc; background:transparent; cursor:pointer }
+.card { border:1px solid rgba(0,0,0,0.06); padding:12px; border-radius:8px; background:rgba(255,255,255,0.02)}
+.app.dark .card { border-color: rgba(255,255,255,0.06) }
+video { max-width:100%; border-radius:8px }
+canvas { width:100%; height:60px; display:block; margin-top:8px; background:transparent }
